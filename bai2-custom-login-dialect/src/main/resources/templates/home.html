@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
+      layout:decorate="~{layouts/layout}">
+<head>
+    <title>Trang chủ</title>
+</head>
+<body>
+<main layout:fragment="content">
+    <section class="hero-card">
+        <h1>Xin chào, <span th:text="${#authentication.principal.fullName}">Người dùng</span>!</h1>
+        <p>Bạn đã đăng nhập thành công vào hệ thống IOTSTAR SHOP.</p>
+
+        <div class="profile-summary" sec:authorize="isAuthenticated()">
+            <img th:src="${#authentication.principal.images != null and !#authentication.principal.images.isEmpty()} ? ${#authentication.principal.images} : @{/images/avatar-default.png}"
+                 alt="Avatar"
+                 class="profile-avatar-lg"/>
+            <ul class="profile-details">
+                <li><strong>Họ tên:</strong> <span th:text="${#authentication.principal.fullName}"></span></li>
+                <li><strong>Username:</strong> <span th:text="${#authentication.principal.username}"></span></li>
+                <li><strong>Email:</strong> <span th:text="${#authentication.principal.email}"></span></li>
+                <li><strong>Vai trò:</strong> <span th:text="${#authentication.principal.role}"></span></li>
+            </ul>
+        </div>
+    </section>
+</main>
+</body>
+</html>

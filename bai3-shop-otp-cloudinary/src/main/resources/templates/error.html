@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layouts/layout}">
+<head>
+    <title>Lỗi hệ thống</title>
+</head>
+<body>
+<main layout:fragment="content">
+    <section class="hero-card text-center">
+        <h1 class="error-code" th:text="${statusCode}">404</h1>
+        <p th:text="${errorMessage}">Đã xảy ra lỗi.</p>
+        <a th:href="@{/}" class="btn btn-primary">Quay về trang chủ</a>
+    </section>
+</main>
+</body>
+</html>
