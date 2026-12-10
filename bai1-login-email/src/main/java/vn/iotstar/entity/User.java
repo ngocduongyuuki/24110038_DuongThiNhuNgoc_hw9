@@ -24,7 +24,7 @@ public class User {
     @Column(nullable = false, length = 150)
     private String password;
 
-    @Column(nullable = false, length = 120, columnDefinition = "nvarchar(120)")
+    @Column(nullable = false, length = 255, columnDefinition = "NVARCHAR(255)")
     private String fullName;
 
     @Column(nullable = false)

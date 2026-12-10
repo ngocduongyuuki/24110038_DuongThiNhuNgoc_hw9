@@ -24,7 +24,7 @@ public class SecurityConfig {
         http
             .authorizeHttpRequests(auth -> auth
                 .requestMatchers(
-                    "/", "/login", "/register", "/verify-otp",
+                    "/", "/home", "/login", "/register", "/verify-otp",
                     "/forgot-password", "/reset-password",
                     "/css/**", "/images/**", "/error"
                 ).permitAll()
@@ -44,6 +44,7 @@ public class SecurityConfig {
                 .logoutUrl("/logout")
                 .logoutSuccessUrl("/login?logout=true")
                 .invalidateHttpSession(true)
+                .clearAuthentication(true)
                 .deleteCookies("JSESSIONID")
                 .permitAll()
             );

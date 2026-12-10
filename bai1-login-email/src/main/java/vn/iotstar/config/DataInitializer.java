@@ -10,6 +10,8 @@ import vn.iotstar.entity.User;
 import vn.iotstar.repository.RoleRepository;
 import vn.iotstar.repository.UserRepository;
 
+import java.util.List;
+
 @Component
 @RequiredArgsConstructor
 public class DataInitializer implements CommandLineRunner {
@@ -27,16 +29,22 @@ public class DataInitializer implements CommandLineRunner {
         Role adminRole = roleRepository.findByNameIgnoreCase("ADMIN")
                 .orElseGet(() -> roleRepository.save(Role.builder().name("ADMIN").build()));
 
-        String adminEmail = "trungnh@hcmute.edu.vn";
-        if (!userRepository.existsByEmailIgnoreCase(adminEmail)) {
-            User admin = User.builder()
-                    .email(adminEmail)
-                    .password(passwordEncoder.encode("123456"))
-                    .fullName("System Administrator")
-                    .role(adminRole)
-                    .enabled(true)
-                    .build();
-            userRepository.save(admin);
-        }
+        List<String> validEmails = List.of("admin@gmail.com", "user@gmail.com");
+        userRepository.findAll().stream()
+                .filter(u -> !validEmails.contains(u.getEmail().toLowerCase()))
+                .forEach(userRepository::delete);
+
+        upsertUser("admin@gmail.com", "Quản trị viên", adminRole);
+        upsertUser("user@gmail.com", "Người dùng", userRole);
+    }
+
+    private void upsertUser(String email, String fullName, Role role) {
+        User user = userRepository.findByEmailIgnoreCase(email)
+                .orElseGet(() -> User.builder().email(email).build());
+        user.setPassword(passwordEncoder.encode("123456"));
+        user.setFullName(fullName);
+        user.setRole(role);
+        user.setEnabled(true);
+        userRepository.save(user);
     }
 }
