@@ -23,7 +23,6 @@ Repository tổng hợp 3 bài thực hành xây dựng hệ thống xác thực
 ├── bai1-login-email/              # Bài 1: Đăng nhập Email + Thymeleaf fragment thuần (Port 8080)
 ├── bai2-custom-login-dialect/     # Bài 2: Custom Login Username/Email + Layout Dialect (Port 8081)
 ├── bai3-shop-otp-cloudinary/      # Bài 3: Shop OTP Email + CRUD User/Product + Cloudinary (Port 8082)
-├── screenshots/                   # Thư mục lưu ảnh chụp giao diện minh họa
 │   ├── bai1/
 │   ├── bai2/
 │   └── bai3/
@@ -108,7 +107,7 @@ mvn -f bai3-shop-otp-cloudinary\pom.xml spring-boot:run
 
 | Username | Email | Mật khẩu | Họ và tên | Quyền (`Role`) |
 | :--- | :--- | :---: | :--- | :---: |
-| `admin` | `admin@iotstar.vn` *(hoặc `admin@gmail.com` nếu đã chạy Bài 2)* | `123456` | Quản trị viên | `ROLE_ADMIN` |
+| `admin` | `admin@iotstar.vn` * `admin@gmail.com`* | `123456` | Quản trị viên | `ROLE_ADMIN` |
 
 **Sản phẩm mẫu** (tự động tạo khi bảng `products` trống):
 - **Áo dài truyền thống lụa tơ tằm** (`1.250.000 đ`)
