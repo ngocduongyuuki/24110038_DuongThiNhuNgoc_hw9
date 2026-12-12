@@ -9,7 +9,7 @@
         <nav class="topbar-nav">
             <div sec:authorize="isAuthenticated()" class="user-info">
                 <span class="user-greeting">Xin chào, <strong sec:authentication="name"></strong></span>
-                <form th:action="@{/logout}" method="post" class="logout-form">
+                <form th:action="@{/logout}" method="post" accept-charset="UTF-8" class="logout-form">
                     <button type="submit" class="btn btn-logout">Đăng xuất</button>
                 </form>
             </div>

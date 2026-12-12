@@ -77,6 +77,7 @@ public class UserController {
                          BindingResult result,
                          Model model,
                          RedirectAttributes redirectAttributes) {
+        System.out.println("FullName nhận được: " + dto.getFullName());
         if (result.hasErrors()) {
             model.addAttribute("isEdit", true);
             return "users/form";

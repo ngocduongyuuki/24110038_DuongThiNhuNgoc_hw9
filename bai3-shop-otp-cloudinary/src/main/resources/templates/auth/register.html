@@ -17,12 +17,11 @@
 
         <div th:if="${error}" class="alert alert-error" th:text="${error}"></div>
 
-        <form th:action="@{/register}" th:object="${registerDTO}" method="post" class="auth-form">
-            <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+        <form th:action="@{/register}" th:object="${registerDTO}" method="post" accept-charset="UTF-8" class="auth-form">
 
             <div class="form-group">
-                <label for="username">Username</label>
-                <input type="text" id="username" th:field="*{username}" placeholder="Nhập username" required/>
+                <label for="username">Tên đăng nhập</label>
+                <input type="text" id="username" th:field="*{username}" placeholder="Nhập tên đăng nhập" required/>
                 <span class="field-error" th:if="${#fields.hasErrors('username')}" th:errors="*{username}"></span>
             </div>
 

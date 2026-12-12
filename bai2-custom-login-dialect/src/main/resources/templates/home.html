@@ -9,18 +9,18 @@
 <body>
 <main layout:fragment="content">
     <section class="hero-card">
-        <h1>Xin chào, <span th:text="${#authentication.principal.fullName}">Người dùng</span>!</h1>
+        <h1>Xin chào, <span th:text="${currentUser != null ? currentUser.fullName : #authentication.principal.fullName}">Người dùng</span>!</h1>
         <p>Bạn đã đăng nhập thành công vào hệ thống IOTSTAR SHOP.</p>
 
         <div class="profile-summary" sec:authorize="isAuthenticated()">
-            <img th:src="${#authentication.principal.images != null and !#authentication.principal.images.isEmpty()} ? ${#authentication.principal.images} : @{/images/avatar-default.png}"
-                 alt="Avatar"
+            <img th:src="${(currentUser != null and currentUser.images != null and !currentUser.images.isEmpty()) ? currentUser.images : ((#authentication.principal.images != null and !#authentication.principal.images.isEmpty()) ? #authentication.principal.images : @{/images/avatar-default.png})}"
+                 alt="Ảnh đại diện"
                  class="profile-avatar-lg"/>
             <ul class="profile-details">
-                <li><strong>Họ tên:</strong> <span th:text="${#authentication.principal.fullName}"></span></li>
-                <li><strong>Username:</strong> <span th:text="${#authentication.principal.username}"></span></li>
-                <li><strong>Email:</strong> <span th:text="${#authentication.principal.email}"></span></li>
-                <li><strong>Vai trò:</strong> <span th:text="${#authentication.principal.role}"></span></li>
+                <li><strong>Họ tên:</strong> <span th:text="${currentUser != null ? currentUser.fullName : #authentication.principal.fullName}"></span></li>
+                <li><strong>Tên đăng nhập:</strong> <span th:text="${currentUser != null ? currentUser.username : #authentication.principal.username}"></span></li>
+                <li><strong>Email:</strong> <span th:text="${currentUser != null ? currentUser.email : #authentication.principal.email}"></span></li>
+                <li><strong>Vai trò:</strong> <span th:text="${currentUser != null ? currentUser.roleName : #authentication.principal.role}"></span></li>
             </ul>
         </div>
     </section>

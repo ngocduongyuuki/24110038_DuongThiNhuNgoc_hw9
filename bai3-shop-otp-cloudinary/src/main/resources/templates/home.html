@@ -4,22 +4,22 @@
       xmlns:sec="http://www.thymeleaf.org/extras/spring-security"
       layout:decorate="~{layouts/layout}">
 <head>
-    <title>Dashboard</title>
+    <title>Bảng điều khiển</title>
 </head>
 <body>
 <main layout:fragment="content">
     <section class="hero-card">
-        <h1>Dashboard Quản Lý Shop</h1>
-        <p>Thống kê tổng quan hệ thống bán hàng IOTSTAR SHOP.</p>
+        <h1>Bảng điều khiển IOTSTAR SHOP</h1>
+        <p>Thống kê tổng quan người dùng, sản phẩm và truy cập nhanh các chức năng quản lý.</p>
 
         <div class="stats-grid">
             <div class="stat-card">
-                <div class="stat-label">Total Users</div>
+                <div class="stat-label">Tổng số người dùng</div>
                 <div class="stat-value" th:text="${userCount}">0</div>
                 <a sec:authorize="hasRole('ADMIN')" th:href="@{/users}" class="stat-link">Quản lý người dùng &rarr;</a>
             </div>
             <div class="stat-card">
-                <div class="stat-label">Total Products</div>
+                <div class="stat-label">Tổng số sản phẩm</div>
                 <div class="stat-value" th:text="${productCount}">0</div>
                 <a sec:authorize="isAuthenticated()" th:href="@{/products}" class="stat-link">Quản lý sản phẩm &rarr;</a>
             </div>

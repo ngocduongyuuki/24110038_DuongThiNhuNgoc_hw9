@@ -19,7 +19,7 @@
         <div th:if="${message}" class="alert alert-success" th:text="${message}"></div>
         <div th:if="${error}" class="alert alert-error" th:text="${error}"></div>
 
-        <form th:action="@{/products}" method="get" class="search-bar">
+        <form th:action="@{/products}" method="get" accept-charset="UTF-8" class="search-bar">
             <input type="text" name="keyword" th:value="${keyword}" placeholder="Tìm theo tên hoặc mô tả sản phẩm..."/>
             <button type="submit" class="btn btn-primary">Tìm kiếm</button>
             <a th:href="@{/products}" class="btn btn-outline">Đặt lại</a>
@@ -58,9 +58,8 @@
                     <td th:text="${p.username}">admin</td>
                     <td class="actions-cell">
                         <a th:href="@{/products/edit/{id}(id=${p.id})}" class="btn btn-sm btn-secondary">Sửa</a>
-                        <form th:action="@{/products/delete/{id}(id=${p.id})}" method="post" class="inline-form"
+                        <form th:action="@{/products/delete/{id}(id=${p.id})}" method="post" accept-charset="UTF-8" class="inline-form"
                               onsubmit="return confirm('Bạn có chắc muốn xóa sản phẩm này?');">
-                            <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
                             <button type="submit" class="btn btn-sm btn-logout">Xóa</button>
                         </form>
                     </td>

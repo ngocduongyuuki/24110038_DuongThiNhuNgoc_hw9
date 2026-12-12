@@ -8,9 +8,15 @@
 <main class="main-content">
     <section class="hero-card">
         <h1>Trang chủ</h1>
-        <p sec:authorize="isAuthenticated()">
-            Chào mừng bạn đã đăng nhập thành công với email <strong sec:authentication="name"></strong>.
-        </p>
+        <div sec:authorize="isAuthenticated()">
+            <p>
+                Chào mừng <strong th:text="${currentUser != null ? currentUser.fullName : #authentication.name}">Người dùng</strong>
+                đã đăng nhập thành công với email <strong sec:authentication="name"></strong>.
+            </p>
+            <p th:if="${currentUser != null}">
+                Vai trò hiện tại: <strong th:text="${currentUser.roleName}">USER</strong>
+            </p>
+        </div>
         <p sec:authorize="!isAuthenticated()">
             Chào mừng bạn đến với hệ thống <strong>IOTSTAR SHOP</strong>. Vui lòng đăng nhập bằng Email để tiếp tục.
         </p>

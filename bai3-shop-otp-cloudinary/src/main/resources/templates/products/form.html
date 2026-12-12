@@ -18,9 +18,9 @@
         <form th:action="${isEdit} ? @{/products/edit/{id}(id=${productDTO.id})} : @{/products/create}"
               th:object="${productDTO}"
               method="post"
+              accept-charset="UTF-8"
               enctype="multipart/form-data"
               class="entity-form">
-            <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
 
             <div class="form-group">
                 <label for="name">Tên sản phẩm</label>
