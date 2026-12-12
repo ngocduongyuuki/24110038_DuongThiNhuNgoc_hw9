@@ -137,43 +137,55 @@ mvn -f bai3-shop-otp-cloudinary\pom.xml spring-boot:run
 
 ### Bài 1: `bai1-login-email`
 - **Trang đăng nhập:**
-  ![Bài 1 - Trang đăng nhập](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/75ade608-8e4c-4616-b20f-a07b051611e6" />
-)
+  ![Bài 1 - Trang đăng nhập]
+  <img width="1917" height="1086" alt="Screenshot 2026-12-13 000004" src="https://github.com/user-attachments/assets/e62d52ef-e461-453f-a2d4-25ec405bdd22" />
+
 - **Trang chủ sau khi đăng nhập (hiển thị thông tin trên header):**
-  ![Bài 1 - Trang chủ](<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/cc10a5c8-df1e-413b-94e5-9a66ab2a724b" />
-)
+  ![Bài 1 - Trang chủ]
+  <img width="1917" height="1086" alt="Screenshot 2026-12-13 000004" src="https://github.com/user-attachments/assets/e2bb9e9d-14b9-4c17-9314-1782b0196106" />
+
 
 ### Bài 2: `bai2-custom-login-dialect`
 - **Trang đăng nhập:**
-  ![Bài 2 - Trang đăng nhập](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/9f86e6a6-46dd-4f44-b52b-c35862498d5c" />
-)
+  ![Bài 2 - Trang đăng nhập]
+  <img width="1916" height="1087" alt="Screenshot 2026-12-13 000452" src="https://github.com/user-attachments/assets/514a2b97-6dec-40ce-9446-a43318e67122" />
+
 - **Trang chủ đăng nhập bằng Username/Email (hiển thị Avatar + FullName trên header):**
-  ![Bài 2 - Trang chủ](<img width="1916" height="1087" alt="image" src="https://github.com/user-attachments/assets/00173dfa-4d3c-4a41-9577-80bef5d6a64e" />
-)
+  ![Bài 2 - Trang chủ]
+  <img width="1917" height="1092" alt="Screenshot 2026-12-13 000528" src="https://github.com/user-attachments/assets/7a301623-f9c3-4600-be58-089f26388e81" />
+
 
 ### Bài 3: `bai3-shop-otp-cloudinary`
 - **Trang đăng nhập:**
-  ![Bài 3 - Trang đăng nhập](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/2c21bb98-da82-4f5b-8557-7f3e698b398d" />
-)
+  ![Bài 3 - Trang đăng nhập]
+  <img width="1917" height="1092" alt="Screenshot 2026-12-13 000716" src="https://github.com/user-attachments/assets/0bb2d415-09da-45b5-8a9e-c1edd561ca72" />
+
 - **Trang đăng ký tài khoản:**
-  ![Bài 3 - Trang đăng ký](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/2df6a45a-e95d-4f50-9e05-d055abbac68a" />
-)
+  ![Bài 3 - Trang đăng ký]
+  <img width="1917" height="1092" alt="Screenshot 2026-12-13 000744" src="https://github.com/user-attachments/assets/731a8d0b-918f-4ee1-9588-9a14d29daa78" />
+
 - **Email nhận mã OTP & Trang xác thực OTP:**
-  ![Bài 3 - Xác thực OTP](<img width="1917" height="1090" alt="image" src="https://github.com/user-attachments/assets/4e621f9b-f526-4c71-a5ac-54fc5156970a" />
-)
+  ![Bài 3 - Xác thực OTP]
+  <img width="1917" height="1090" alt="Screenshot 2026-12-13 000854" src="https://github.com/user-attachments/assets/43d4d773-99a4-4cac-83ee-b489dda201aa" />
+
 - **Trang chủ Dashboard (thống kê tổng User & Product):**
-  ![Bài 3 - Trang chủ Dashboard](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/f1304a0d-f3ed-4e83-8693-c5066bf46b9f" />
-)
+  ![Bài 3 - Trang chủ Dashboard]
+  <img width="1917" height="1092" alt="Screenshot 2026-12-13 001042" src="https://github.com/user-attachments/assets/7db72c1d-0521-4224-ad28-a2d7c820895b" />
+
 - **Quản lý User (Danh sách, Tìm kiếm, Phân trang, Số SP):**
-  ![Bài 3 - Danh sách người dùng](<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/1007dca6-3a54-4072-bc56-00cf698f20aa" />
-)
+  ![Bài 3 - Danh sách người dùng]
+  <img width="1917" height="1087" alt="Screenshot 2026-12-13 001139" src="https://github.com/user-attachments/assets/15a9b4c3-cfda-4e53-9d39-e714c586a605" />
+
 - **Form thêm/sửa User:**
-  ![Bài 3 - Form người dùng](<img width="1917" height="1086" alt="image" src="https://github.com/user-attachments/assets/0e6d40a2-44f4-4617-b1d3-75779dfd8e9d" />
-)
+  ![Bài 3 - Form người dùng]
+  <img width="1917" height="1086" alt="Screenshot 2026-12-13 001203" src="https://github.com/user-attachments/assets/a37df06e-c3e5-4356-9238-d072c54369ff" />
+
 - **Quản lý Product (Danh sách, Tìm kiếm, Phân trang):**
-  ![Bài 3 - Danh sách sản phẩm](<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/0c522ea4-c196-4aa0-b97f-51f6fb60051c" />
-)
+  ![Bài 3 - Danh sách sản phẩm]
+  <img width="1917" height="1087" alt="Screenshot 2026-12-13 001224" src="https://github.com/user-attachments/assets/19032155-f759-49ba-bd5c-15b8e8364c6d" />
+
 - **Form thêm/sửa Product (Upload ảnh Cloudinary):**
-  ![Bài 3 - Form sản phẩm](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/13e417d5-7e77-4d09-bf8d-f404f443b5ed" />
-)
+  ![Bài 3 - Form sản phẩm]
+  <img width="1917" height="1092" alt="Screenshot 2026-12-13 001316" src="https://github.com/user-attachments/assets/a4a741ef-caf3-467c-9b81-8a473608504e" />
+
 
