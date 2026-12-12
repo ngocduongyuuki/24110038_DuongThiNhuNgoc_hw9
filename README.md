@@ -142,8 +142,7 @@ mvn -f bai3-shop-otp-cloudinary\pom.xml spring-boot:run
 
 - **Trang chủ sau khi đăng nhập (hiển thị thông tin trên header):**
   ![Bài 1 - Trang chủ]
-  <img width="1917" height="1086" alt="Screenshot 2026-12-13 000004" src="https://github.com/user-attachments/assets/e2bb9e9d-14b9-4c17-9314-1782b0196106" />
-
+<img width="1917" height="1087" alt="Screenshot 2026-12-12 235920" src="https://github.com/user-attachments/assets/b3091dff-17ca-45ff-931f-8e6b2042885f" />
 
 ### Bài 2: `bai2-custom-login-dialect`
 - **Trang đăng nhập:**
