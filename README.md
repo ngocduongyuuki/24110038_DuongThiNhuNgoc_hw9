@@ -137,34 +137,43 @@ mvn -f bai3-shop-otp-cloudinary\pom.xml spring-boot:run
 
 ### Bài 1: `bai1-login-email`
 - **Trang đăng nhập:**
-  ![Bài 1 - Trang đăng nhập](screenshots/bai1/login.png)
+  ![Bài 1 - Trang đăng nhập](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/75ade608-8e4c-4616-b20f-a07b051611e6" />
+)
 - **Trang chủ sau khi đăng nhập (hiển thị thông tin trên header):**
-  ![Bài 1 - Trang chủ](screenshots/bai1/home.png)
+  ![Bài 1 - Trang chủ](<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/cc10a5c8-df1e-413b-94e5-9a66ab2a724b" />
+)
 
 ### Bài 2: `bai2-custom-login-dialect`
 - **Trang đăng nhập:**
-  ![Bài 2 - Trang đăng nhập](screenshots/bai2/login.png)
+  ![Bài 2 - Trang đăng nhập](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/9f86e6a6-46dd-4f44-b52b-c35862498d5c" />
+)
 - **Trang chủ đăng nhập bằng Username/Email (hiển thị Avatar + FullName trên header):**
-  ![Bài 2 - Trang chủ](screenshots/bai2/home.png)
+  ![Bài 2 - Trang chủ](<img width="1916" height="1087" alt="image" src="https://github.com/user-attachments/assets/00173dfa-4d3c-4a41-9577-80bef5d6a64e" />
+)
 
 ### Bài 3: `bai3-shop-otp-cloudinary`
 - **Trang đăng nhập:**
-  ![Bài 3 - Trang đăng nhập](screenshots/bai3/login.png)
+  ![Bài 3 - Trang đăng nhập](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/2c21bb98-da82-4f5b-8557-7f3e698b398d" />
+)
 - **Trang đăng ký tài khoản:**
-  ![Bài 3 - Trang đăng ký](screenshots/bai3/register.png)
+  ![Bài 3 - Trang đăng ký](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/2df6a45a-e95d-4f50-9e05-d055abbac68a" />
+)
 - **Email nhận mã OTP & Trang xác thực OTP:**
-  ![Bài 3 - Xác thực OTP](screenshots/bai3/verify-otp.png)
-- **Quên mật khẩu & Đặt lại mật khẩu:**
-  ![Bài 3 - Quên mật khẩu](screenshots/bai3/forgot-password.png)
+  ![Bài 3 - Xác thực OTP](<img width="1917" height="1090" alt="image" src="https://github.com/user-attachments/assets/4e621f9b-f526-4c71-a5ac-54fc5156970a" />
+)
 - **Trang chủ Dashboard (thống kê tổng User & Product):**
-  ![Bài 3 - Trang chủ Dashboard](screenshots/bai3/home.png)
+  ![Bài 3 - Trang chủ Dashboard](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/f1304a0d-f3ed-4e83-8693-c5066bf46b9f" />
+)
 - **Quản lý User (Danh sách, Tìm kiếm, Phân trang, Số SP):**
-  ![Bài 3 - Danh sách người dùng](screenshots/bai3/users-list.png)
+  ![Bài 3 - Danh sách người dùng](<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/1007dca6-3a54-4072-bc56-00cf698f20aa" />
+)
 - **Form thêm/sửa User:**
-  ![Bài 3 - Form người dùng](screenshots/bai3/users-form.png)
+  ![Bài 3 - Form người dùng](<img width="1917" height="1086" alt="image" src="https://github.com/user-attachments/assets/0e6d40a2-44f4-4617-b1d3-75779dfd8e9d" />
+)
 - **Quản lý Product (Danh sách, Tìm kiếm, Phân trang):**
-  ![Bài 3 - Danh sách sản phẩm](screenshots/bai3/products-list.png)
+  ![Bài 3 - Danh sách sản phẩm](<img width="1917" height="1087" alt="image" src="https://github.com/user-attachments/assets/0c522ea4-c196-4aa0-b97f-51f6fb60051c" />
+)
 - **Form thêm/sửa Product (Upload ảnh Cloudinary):**
-  ![Bài 3 - Form sản phẩm](screenshots/bai3/products-form.png)
-- **Trang báo lỗi phân quyền 403:**
-  ![Bài 3 - Lỗi phân quyền 403](screenshots/bai3/access-denied.png)
+  ![Bài 3 - Form sản phẩm](<img width="1917" height="1092" alt="image" src="https://github.com/user-attachments/assets/13e417d5-7e77-4d09-bf8d-f404f443b5ed" />
+)
+
